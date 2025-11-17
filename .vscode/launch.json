@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "command": "npm start",
+            "name": "Run npm start",
+            "request": "launch",
+            "type": "node-terminal"
+        },
+
+
+
+        {
+            "type": "chrome",
+            "name": "http://localhost:5173/dashboard/profile",
+            "request": "launch",
+            "url": "http://localhost:5173/dashboard/profile"
+        }
+    ]
+}
